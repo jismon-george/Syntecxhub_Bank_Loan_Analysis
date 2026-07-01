@@ -1,0 +1,59 @@
+=== KEY PERFORMANCE INDICATORS ===
+Total Loan Applications: 6,500
+Total Funded Amount: $67,439,800
+Total Amount Received: $33,595,163
+Average Interest Rate: 12.24%
+Average DTI: 18.23%
+Good Loan %: 84.3%  | Bad Loan %: 15.7%
+Good Loan Funded: $56,716,500 | Received: $28,753,146
+Bad Loan Funded: $10,723,300 | Received: $4,842,017
+
+=== FACTORS AFFECTING APPROVAL / REPAYMENT ===
+-- Bad loan rate by Grade --
+grade
+A     7.8
+B    11.8
+C    16.4
+D    21.0
+E    24.3
+F    26.4
+G    29.1
+
+-- Bad loan rate by Home Ownership --
+home_ownership
+MORTGAGE    15.2
+OWN         17.7
+RENT        15.6
+
+-- Bad loan rate by Term --
+term_months
+36    16.2
+60    14.5
+
+-- Bad loan rate by Verification Status --
+verification_status
+Not Verified       15.7
+Source Verified    14.8
+Verified           16.6
+
+-- Avg DTI: Good vs Bad --
+good_bad_loan
+Bad Loan     18.98
+Good Loan    18.10
+
+-- Avg Interest Rate: Good vs Bad --
+good_bad_loan
+Bad Loan     13.84
+Good Loan    11.94
+
+-- Avg Annual Income: Good vs Bad --
+good_bad_loan
+Bad Loan     59588.0
+Good Loan    61581.0
+
+-- Correlation of numeric factors with Bad Loan flag --
+int_rate         0.155
+dti              0.041
+annual_income   -0.022
+loan_amount      0.009
+total_acc       -0.031
